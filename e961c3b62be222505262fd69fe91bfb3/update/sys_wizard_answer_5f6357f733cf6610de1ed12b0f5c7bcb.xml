@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_wizard_answer">
+    <sys_wizard_answer action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <answer>Article Incorporation Request Mock0005</answer>
+        <button_label/>
+        <dependent_value/>
+        <element/>
+        <name>Article Incorporation Request Mock0005</name>
+        <next_question/>
+        <order>100</order>
+        <payload_name/>
+        <question display_value="Task" name="Task">ad9d442bdb232110366e044cd396197d</question>
+        <roles/>
+        <script/>
+        <sys_class_name>sys_wizard_answer</sys_class_name>
+        <sys_created_by>haru.nakano@grcore.com</sys_created_by>
+        <sys_created_on>2025-08-06 06:59:18</sys_created_on>
+        <sys_id>5f6357f733cf6610de1ed12b0f5c7bcb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Article Incorporation Request Mock0005</sys_name>
+        <sys_package display_value="app 0005" source="x_thl_app_0005">e961c3b62be222505262fd69fe91bfb3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0005">e961c3b62be222505262fd69fe91bfb3</sys_scope>
+        <sys_update_name>sys_wizard_answer_5f6357f733cf6610de1ed12b0f5c7bcb</sys_update_name>
+        <sys_updated_by>haru.nakano@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-08-06 06:59:18</sys_updated_on>
+        <table/>
+        <target_url>x_thl_app_0005_article_incorporation_request_mock0005.do</target_url>
+        <type>1</type>
+    </sys_wizard_answer>
+</record_update>

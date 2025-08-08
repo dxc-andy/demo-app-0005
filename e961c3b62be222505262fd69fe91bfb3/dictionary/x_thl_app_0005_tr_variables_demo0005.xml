@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="d7780dfd47f6a2108a4393c4116d433c" label="tr_variables_demo0005" max_length="40" name="x_thl_app_0005_tr_variables_demo0005" type="collection">
+        <element label="applicant" max_length="32" name="u_applicant" reference="sys_user" type="reference"/>
+        <element label="Inquirty details" max_length="4000" name="u_inquirty_details" type="string"/>
+        <index name="index">
+            <element name="u_applicant"/>
+        </index>
+    </element>
+</database>

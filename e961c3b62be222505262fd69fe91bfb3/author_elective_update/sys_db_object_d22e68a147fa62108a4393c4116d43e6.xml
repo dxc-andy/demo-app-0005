@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object">
+    <sys_db_object action="DELETE">
+        <access/>
+        <actions_access>true</actions_access>
+        <alter_access>true</alter_access>
+        <caller_access/>
+        <client_scripts_access>true</client_scripts_access>
+        <configuration_access>false</configuration_access>
+        <create_access>true</create_access>
+        <create_access_controls>false</create_access_controls>
+        <delete_access>false</delete_access>
+        <filter_extension/>
+        <is_extendable>false</is_extendable>
+        <label>tr_variables_demo_0005</label>
+        <live_feed_enabled>false</live_feed_enabled>
+        <name>x_thl_app_0005_tr_variables_demo_0005</name>
+        <number_ref/>
+        <provider_class/>
+        <read_access>true</read_access>
+        <scriptable_table>false</scriptable_table>
+        <super_class display_value="PHD Variable" name="x_1545914_demo01_phd_variable">f4c20f7d83ce66108d809630ceaad3d5</super_class>
+        <sys_class_name>sys_db_object</sys_class_name>
+        <sys_created_by>makoto.murakawa@grcore.com</sys_created_by>
+        <sys_created_on>2025-07-17 08:55:14</sys_created_on>
+        <sys_id>d22e68a147fa62108a4393c4116d43e6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>App 0005 Tr Variables Demo 0005</sys_name>
+        <sys_package display_value="app 0005" source="x_thl_app_0005">e961c3b62be222505262fd69fe91bfb3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0005">e961c3b62be222505262fd69fe91bfb3</sys_scope>
+        <sys_update_name>sys_db_object_d22e68a147fa62108a4393c4116d43e6</sys_update_name>
+        <sys_updated_by>makoto.murakawa@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:55:14</sys_updated_on>
+        <update_access>true</update_access>
+        <user_role/>
+        <ws_access>true</ws_access>
+    </sys_db_object>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="app 0005">e961c3b62be222505262fd69fe91bfb3</application>
+        <file_path/>
+        <instance_id>7b7382a6eb0fca145a2dfceacad0cdd5</instance_id>
+        <instance_name>persoldev3</instance_name>
+        <name>sys_db_object_d22e68a147fa62108a4393c4116d43e6</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object"><sys_db_object action="INSERT_OR_UPDATE"><access/><actions_access>true</actions_access><alter_access>true</alter_access><caller_access/><client_scripts_access>true</client_scripts_access><configuration_access>false</configuration_access><create_access>true</create_access><create_access_controls>false</create_access_controls><delete_access>false</delete_access><filter_extension/><is_extendable>false</is_extendable><label>tr_variables_demo_0005</label><live_feed_enabled>false</live_feed_enabled><name>x_thl_app_0005_tr_variables_demo_0005</name><number_ref/><provider_class/><read_access>true</read_access><scriptable_table>false</scriptable_table><super_class display_value="PHD Variable" name="x_1545914_demo01_phd_variable">f4c20f7d83ce66108d809630ceaad3d5</super_class><sys_class_name>sys_db_object</sys_class_name><sys_created_by>makoto.murakawa@grcore.com</sys_created_by><sys_created_on>2025-07-17 08:55:14</sys_created_on><sys_id>d22e68a147fa62108a4393c4116d43e6</sys_id><sys_mod_count>0</sys_mod_count><sys_name>App 0005 Tr Variables Demo 0005</sys_name><sys_package display_value="app 0005" source="x_thl_app_0005">e961c3b62be222505262fd69fe91bfb3</sys_package><sys_policy/><sys_scope display_value="app 0005">e961c3b62be222505262fd69fe91bfb3</sys_scope><sys_update_name>sys_db_object_d22e68a147fa62108a4393c4116d43e6</sys_update_name><sys_updated_by>makoto.murakawa@grcore.com</sys_updated_by><sys_updated_on>2025-07-17 08:55:14</sys_updated_on><update_access>true</update_access><user_role/><ws_access>true</ws_access></sys_db_object></record_update>]]></payload>
+        <payload_hash>3866708</payload_hash>
+        <record_name>tr_variables_demo_0005</record_name>
+        <reverted_from/>
+        <source>a161c3b62be222505262fd69fe91bfb5</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>makoto.murakawa@grcore.com</sys_created_by>
+        <sys_created_on>2025-07-17 08:55:15</sys_created_on>
+        <sys_id>a22ea8a147fa62108a4393c4116d437f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1981798503d0000001</sys_recorded_at>
+        <sys_updated_by>makoto.murakawa@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:55:15</sys_updated_on>
+        <type>Table</type>
+        <update_guid>2a2ea8a1f0fa62100a7da4e6cd4b317e</update_guid>
+        <update_guid_history>2a2ea8a1f0fa62100a7da4e6cd4b317e:3866708</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>makoto.murakawa@grcore.com</sys_created_by>
+        <sys_created_on>2025-07-18 05:27:13</sys_created_on>
+        <sys_db_object display_value="" name="sys_db_object">sys_db_object</sys_db_object>
+        <sys_id>eaed5aa4136248e88f33f162c43cf4c4</sys_id>
+        <sys_metadata>d22e68a147fa62108a4393c4116d43e6</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>tr_variables_demo_0005</sys_name>
+        <sys_package display_value="app 0005" source="x_thl_app_0005">e961c3b62be222505262fd69fe91bfb3</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="app 0005">e961c3b62be222505262fd69fe91bfb3</sys_scope>
+        <sys_scope_delete display_value="">970465387abc4f089779131b9d781840</sys_scope_delete>
+        <sys_update_name>sys_db_object_d22e68a147fa62108a4393c4116d43e6</sys_update_name>
+        <sys_update_version display_value="sys_db_object_d22e68a147fa62108a4393c4116d43e6">a22ea8a147fa62108a4393c4116d437f</sys_update_version>
+        <sys_updated_by>makoto.murakawa@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-07-18 05:27:13</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

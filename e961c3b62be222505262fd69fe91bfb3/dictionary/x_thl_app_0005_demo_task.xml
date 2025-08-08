@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="1fcdedeb47e662508a4393c4116d43eb" extends="x_thl_phd_core_tr_task" label="Demo Task" max_length="40" name="x_thl_app_0005_demo_task" type="collection"/>
+</database>

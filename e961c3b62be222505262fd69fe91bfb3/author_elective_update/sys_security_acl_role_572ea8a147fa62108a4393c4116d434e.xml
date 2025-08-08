@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>makoto.murakawa@grcore.com</sys_created_by>
+        <sys_created_on>2025-07-17 08:55:18</sys_created_on>
+        <sys_id>572ea8a147fa62108a4393c4116d434e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_thl_app_0005_tr_variables_demo_0005.x_thl_app_0005.user</sys_name>
+        <sys_package display_value="app 0005" source="x_thl_app_0005">e961c3b62be222505262fd69fe91bfb3</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="app 0005">e961c3b62be222505262fd69fe91bfb3</sys_scope>
+        <sys_security_acl display_value="x_thl_app_0005_tr_variables_demo_0005">db2ea8a147fa62108a4393c4116d4349</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_572ea8a147fa62108a4393c4116d434e</sys_update_name>
+        <sys_updated_by>makoto.murakawa@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:55:18</sys_updated_on>
+        <sys_user_role display_value="x_thl_app_0005.user" name="x_thl_app_0005.user">7d6107b62be222505262fd69fe91bf1f</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="app 0005">e961c3b62be222505262fd69fe91bfb3</application>
+        <file_path/>
+        <instance_id>7b7382a6eb0fca145a2dfceacad0cdd5</instance_id>
+        <instance_name>persoldev3</instance_name>
+        <name>sys_security_acl_role_572ea8a147fa62108a4393c4116d434e</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>makoto.murakawa@grcore.com</sys_created_by><sys_created_on>2025-07-17 08:55:18</sys_created_on><sys_id>572ea8a147fa62108a4393c4116d434e</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_thl_app_0005_tr_variables_demo_0005.x_thl_app_0005.user</sys_name><sys_package display_value="app 0005" source="x_thl_app_0005">e961c3b62be222505262fd69fe91bfb3</sys_package><sys_policy/><sys_scope display_value="app 0005">e961c3b62be222505262fd69fe91bfb3</sys_scope><sys_security_acl display_value="x_thl_app_0005_tr_variables_demo_0005">db2ea8a147fa62108a4393c4116d4349</sys_security_acl><sys_update_name>sys_security_acl_role_572ea8a147fa62108a4393c4116d434e</sys_update_name><sys_updated_by>makoto.murakawa@grcore.com</sys_updated_by><sys_updated_on>2025-07-17 08:55:18</sys_updated_on><sys_user_role display_value="x_thl_app_0005.user" name="x_thl_app_0005.user">7d6107b62be222505262fd69fe91bf1f</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>-1432833367</payload_hash>
+        <record_name>x_thl_app_0005_tr_variables_demo_0005.x_thl_app_0005.user</record_name>
+        <reverted_from/>
+        <source>a161c3b62be222505262fd69fe91bfb5</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>makoto.murakawa@grcore.com</sys_created_by>
+        <sys_created_on>2025-07-17 08:55:18</sys_created_on>
+        <sys_id>9f2ee8a147fa62108a4393c4116d4318</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19817985e580000001</sys_recorded_at>
+        <sys_updated_by>makoto.murakawa@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-07-17 08:55:18</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>572ee8a112fa6210f89ddf084c404618</update_guid>
+        <update_guid_history>572ee8a112fa6210f89ddf084c404618:-1432833367</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">592809fd47f6a2108a4393c4116d4387</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>makoto.murakawa@grcore.com</sys_created_by>
+        <sys_created_on>2025-07-18 05:27:14</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>3ed11fef944a4f2689e32b71053ac069</sys_id>
+        <sys_metadata>572ea8a147fa62108a4393c4116d434e</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_thl_app_0005_tr_variables_demo_0005.x_thl_app_0005.user</sys_name>
+        <sys_package display_value="app 0005" source="x_thl_app_0005">e961c3b62be222505262fd69fe91bfb3</sys_package>
+        <sys_parent display_value="">db2ea8a147fa62108a4393c4116d4349</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="app 0005">e961c3b62be222505262fd69fe91bfb3</sys_scope>
+        <sys_scope_delete display_value="">970465387abc4f089779131b9d781840</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_572ea8a147fa62108a4393c4116d434e</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_572ea8a147fa62108a4393c4116d434e">9f2ee8a147fa62108a4393c4116d4318</sys_update_version>
+        <sys_updated_by>makoto.murakawa@grcore.com</sys_updated_by>
+        <sys_updated_on>2025-07-18 05:27:14</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

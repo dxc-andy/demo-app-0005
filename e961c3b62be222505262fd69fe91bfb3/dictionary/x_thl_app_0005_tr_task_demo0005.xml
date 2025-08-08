@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="9ad7c1fd47f6a2108a4393c4116d432a" label="tr_task_demo0005" max_length="40" name="x_thl_app_0005_tr_task_demo0005" type="collection">
+        <element label="Inquiry_response" max_length="40" name="u_inquiry_response" type="string"/>
+    </element>
+</database>

@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="5f6357f733cf6610de1ed12b0f5c7b02" extends="x_thl_app_0005_tr_base" label="Article Incorporation Request Mock0005" max_length="40" name="x_thl_app_0005_article_incorporation_request_mock0005" type="collection"/>
+</database>

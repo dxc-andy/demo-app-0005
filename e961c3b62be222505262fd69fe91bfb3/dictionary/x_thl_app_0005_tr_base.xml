@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="17b297362b2622505262fd69fe91bfcc" extends="x_thl_phd_core_tr_base" label="Demo Request" max_length="40" name="x_thl_app_0005_tr_base" type="collection"/>
+</database>

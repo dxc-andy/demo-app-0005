@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="674207c0339ba610de1ed12b0f5c7b1d" extends="x_thl_phd_core_tr_variables" label="定款申請変数" max_length="40" name="x_thl_app_0005_tr_variables_teikan_mock_0005" type="collection">
+        <element label="作成者" max_length="32" name="creator_ref" reference="sys_user" type="reference"/>
+        <element label="[申請会社１]その他G会社" max_length="60" name="application_company_1_other_g_company" type="string"/>
+        <element label="部署名" max_length="30" name="division_name" type="string"/>
+        <element label="提出先" max_length="60" name="submission_target" type="string"/>
+        <element label="[申請会社２]その他G会社" max_length="60" name="application_company_2_other_g_company" type="string"/>
+        <element label="[申請会社４]その他G会社" max_length="60" name="application_company_4_other_g_company" type="string"/>
+        <element label="備考４" max_length="60" name="remarks_4" type="string"/>
+        <element label="申請者" max_length="32" name="applicant_ref" reference="sys_user" type="reference"/>
+        <element label="拠点名" max_length="20" name="location_name" type="string"/>
+        <element label="通数３" max_length="5" name="copy_count_3" type="string"/>
+        <element label="使用目的" max_length="60" name="usage_objective" type="string"/>
+        <element label="受領者名" max_length="30" name="recipient_name" type="string"/>
+        <element label="備考１" max_length="60" name="remarks_1" type="string"/>
+        <element choice="1" label="申請会社３" max_length="40" name="application_company_3_choice" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="パーソルプロセス&amp;テクノロジー" sequence="1" value="process_tec"/>
+                <element inactive_on_update="false" label="その他G会社" sequence="2" value="other"/>
+                <element inactive_on_update="false" label="パーソルキャリア" sequence="0" value="career"/>
+            </choice>
+        </element>
+        <element label="通数１" max_length="5" name="copy_count_1" type="string"/>
+        <element label="通数２" max_length="5" name="copy_count_2" type="string"/>
+        <element label="通数４" max_length="5" name="copy_count_4" type="string"/>
+        <element choice="1" label="申請会社２" max_length="40" name="application_company_2_choice" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="パーソルキャリア" sequence="0" value="career"/>
+                <element inactive_on_update="false" label="その他G会社" sequence="2" value="other"/>
+                <element inactive_on_update="false" label="パーソルプロセス&amp;テクノロジー" sequence="1" value="process_tec"/>
+            </choice>
+        </element>
+        <element choice="1" label="申請会社４" max_length="40" name="application_company_4_choice" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="その他G会社" sequence="2" value="other"/>
+                <element inactive_on_update="false" label="パーソルキャリア" sequence="0" value="career"/>
+                <element inactive_on_update="false" label="パーソルプロセス&amp;テクノロジー" sequence="1" value="process_tec"/>
+            </choice>
+        </element>
+        <element label="備考３" max_length="60" name="remarks_3" type="string"/>
+        <element label="所属（申請者）" max_length="32" name="applicant_department_ref" reference="sys_user" type="reference"/>
+        <element choice="3" label="申請会社１" max_length="40" name="application_company_1_choice" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="パーソルプロセス&amp;テクノロジー" sequence="1" value="process_tec"/>
+                <element inactive_on_update="false" label="パーソルキャリア" sequence="0" value="career"/>
+                <element inactive_on_update="false" label="その他G会社" sequence="2" value="other"/>
+            </choice>
+        </element>
+        <element label="備考２" max_length="60" name="remarks_2" type="string"/>
+        <element label="所属（作成者）" max_length="32" name="creator_department_ref" reference="sys_user" type="reference"/>
+        <element label="[申請会社３]その他G会社" max_length="60" name="application_company_3_other_g_company" type="string"/>
+        <element label="申請日" max_length="40" name="request_date" type="glide_date"/>
+        <element label="連絡先（内線）" max_length="20" name="contact_address_extension" type="string"/>
+        <index name="index">
+            <element name="creator_department_ref"/>
+        </index>
+        <index name="index2">
+            <element name="applicant_ref"/>
+        </index>
+        <index name="index3">
+            <element name="applicant_department_ref"/>
+        </index>
+    </element>
+</database>
